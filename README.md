@@ -13,4 +13,4 @@
 | [조성은](https://github.com/Seongeun-Jo/Baekjoon_Python) | 0 | ❌ 미달 (0/5) |
 
 ---
-최근 업데이트: 2026-12-16 01:57:01 (KST)
+최근 업데이트: 2026-12-16 19:15:35 (KST)
